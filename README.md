@@ -134,11 +134,4 @@ A pre-configured demo account is available out of the box:
 
 ---
 
-## 📄 Resume Highlights (For Your CV)
 
-If you are listing this project on your resume, here are ready-to-use bullet points:
-
-- **CareerForge AI | Full-Stack AI Interview Preparation Platform** *(React, Node.js, Express, MongoDB, Google GenAI SDK, Zod)*
-  - Engineered a full-stack interview preparation platform that parses PDF resumes (`Multer`, `pdf-parse`) and evaluates candidate profiles against target job descriptions to generate match scores, skill-gap analyses, and multi-day study roadmaps.
-  - Enforced deterministic, schema-validated AI responses using **Zod** and **JSON Schema** with automated exponential-backoff retries and multi-model fallback to eliminate malformed outputs and handle API rate limits.
-  - Implemented stateless **JWT cookie-based authentication** (`HttpOnly`, `bcryptjs` hashing, token blacklisting on logout) and an automatic in-memory persistence fallback layer for zero-configuration local deployment.
